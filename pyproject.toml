@@ -1,0 +1,11 @@
+[project]
+name='mcpdemolangchain'
+version='1.0'
+description='Add your description here'
+requires-python='>=3.10'
+dependencies= [
+    'langchain-openai>=0.2.2',
+    'langchain-mcp-adapters>=0.1.5',
+    'langgraph>=0.4.5'
+    'mcp>=1.8.2'
+]
